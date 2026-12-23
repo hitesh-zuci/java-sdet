@@ -1,0 +1,39 @@
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+logs/
+
+# macOS files
+.DS_Store
+
+# VS Code workspace settings
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Test reports and generated output
+test-output/
+allure-results/
+allure-report/
